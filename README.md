@@ -5,8 +5,6 @@
 
 - 🌱 I’m currently learning **MERN STACK**
 
-- 👨‍💻 My personal portfolio - <a href="https://vikasnallana.netlify.app/">view</a>
-
 - 💬 Ask me about **Python, Development**
 
 - 📫 How to reach me **vikasnallana@gmail.com**
