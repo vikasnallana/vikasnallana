@@ -41,7 +41,7 @@
 
 <br />
 
-> **🧑‍🏫 Active Campaign — Software Development Instructor @ NxtWave** *(May 2026 – Present)*
+> **🧑‍🏫 EXPERIENCE — Software Development Instructor @ NxtWave** *(May 2026 – Present)*
 > - Mentoring & training students in **Python Full-Stack Development** and **Generative AI** through hands-on sessions covering APIs, databases, web engineering, and AI systems.
 > - Leading live technical workshops, coding sprints, and project-based builds focused on real-world implementation.
 > - Guiding debugging, code reviews, and personalized problem-solving mentorship to help learners level up faster.
