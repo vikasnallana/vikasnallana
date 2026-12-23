@@ -141,13 +141,14 @@
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-<!-- ======================== JOURNEY & CERTIFICATIONS ======================== -->
+<!-- ======================== EDUCATION & CERTIFICATIONS ======================== -->
 <div align="center">
-  <h2>🗺️ Campaign Journey &amp; Achievements</h2>
-  <img src="./assets/quests-timeline.svg" alt="Experience and Education Timeline" width="100%" />
+  <h2>🎓 Education</h2>
+  <img src="./assets/quests-timeline.svg" alt="Education" width="100%" />
 
   <br /><br />
 
+  <h3>🏅 Certifications</h3>
   <p>
     <img src="https://img.shields.io/badge/🏅_Data_Analytics-GeeksforGeeks-2F8D46?style=for-the-badge" alt="Data Analytics GeeksforGeeks" />
     <img src="https://img.shields.io/badge/🐍_Python_Certified-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=050814" alt="Python HackerRank" />
