@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="100%" height="100%" role="img" aria-label="Press Start to Connect Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0e162e"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00f5d4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="1200" height="140" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="140" fill="url(#fBg)"/>
+    <!-- Animated Layered Waves -->
+    <path fill="url(#wave1)" opacity="0.28">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,96 C260,52 460,136 760,82 C960,46 1080,118 1200,88 L1200,140 L0,140 Z;
+                M0,84 C240,126 500,48 780,104 C980,138 1100,66 1200,96 L1200,140 L0,140 Z;
+                M0,96 C260,52 460,136 760,82 C960,46 1080,118 1200,88 L1200,140 L0,140 Z"/>
+    </path>
+    <path fill="url(#wave2)" opacity="0.34">
+      <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+        values="M0,108 C300,136 520,66 840,106 C1020,128 1120,86 1200,100 L1200,140 L0,140 Z;
+                M0,100 C280,68 560,134 860,90 C1040,66 1120,118 1200,108 L1200,140 L0,140 Z;
+                M0,108 C300,136 520,66 840,106 C1020,128 1120,86 1200,100 L1200,140 L0,140 Z"/>
+    </path>
+    <text x="600" y="58" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="16" font-weight="800" fill="#00f5d4" text-anchor="middle" letter-spacing="3">
+      PRESS START TO COLLABORATE
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="84" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94a3b8" text-anchor="middle">
+      Built with Python · GenAI · Pure 4K Vector SVGs  •  ⭐ Star a repo if you enjoyed the quest!
+    </text>
+  </g>
+  <rect x="1" y="1" width="1198" height="138" rx="17" fill="none" stroke="url(#wave1)" stroke-width="1.2" stroke-opacity="0.45"/>
+</svg>

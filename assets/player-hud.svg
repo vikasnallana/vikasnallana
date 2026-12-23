@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="100%" height="100%" role="img" aria-label="Player Profile HUD and Skill Radar">
+  <defs>
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="326" rx="18" fill="url(#hudBg)" stroke="url(#cardStroke)" stroke-width="1.4"/>
+
+  <!-- Left Card: Player Identity -->
+  <rect x="24" y="24" width="352" height="278" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="48" y="54" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#00f5d4" letter-spacing="1.4">◈ CHARACTER SHEET</text>
+  <line x1="48" y1="66" x2="352" y2="66" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- 3D Isometric Emblem -->
+  <g transform="translate(88 124)">
+    <polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" fill="#0f172a" stroke="#00f5d4" stroke-width="2">
+      <animateTransform attributeName="transform" type="scale" values="1;1.05;1" dur="3.4s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-32 28,-16 0,0 -28,-16" fill="#00f5d4" fill-opacity="0.22"/>
+    <polygon points="0,0 28,-16 28,16 0,32" fill="#a855f7" fill-opacity="0.25"/>
+    <polygon points="0,0 -28,-16 -28,16 0,32" fill="#38bdf8" fill-opacity="0.2"/>
+    <text y="6" font-family="ui-monospace, monospace" font-size="17" font-weight="900" fill="#ffffff" text-anchor="middle">VN</text>
+  </g>
+  <text x="136" y="114" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">Vikas Nallana</text>
+  <text x="136" y="135" font-family="ui-monospace, monospace" font-size="11.5" fill="#a855f7" font-weight="700">GENAI &amp; FULL-STACK DEV</text>
+  <text x="136" y="153" font-family="ui-monospace, monospace" font-size="10.5" fill="#22c55e">● QUEST ACTIVE: NXTWAVE</text>
+
+  <!-- Attributes table -->
+  <g font-family="ui-monospace, monospace" font-size="11.5">
+    <text x="48" y="196" fill="#64748b">GUILD</text><text x="148" y="196" fill="#e2e8f0" font-weight="700">NxtWave (Instructor)</text>
+    <text x="48" y="220" fill="#64748b">ORIGIN</text><text x="148" y="220" fill="#e2e8f0" font-weight="700">Hyderabad, India</text>
+    <text x="48" y="244" fill="#64748b">CLASS</text><text x="148" y="244" fill="#00f5d4" font-weight="700">B.Tech CS (AIML) ’26</text>
+    <text x="48" y="268" fill="#64748b">FOCUS</text><text x="148" y="268" fill="#fbbf24" font-weight="700">LLM · RAG · Agents</text>
+    <text x="48" y="290" fill="#64748b">CGPA</text><text x="148" y="290" fill="#38bdf8" font-weight="700">7.87 / 10  ★</text>
+  </g>
+
+  <!-- Center Card: Skill Power Bars -->
+  <rect x="394" y="24" width="422" height="278" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="415" y="54" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#a855f7" letter-spacing="1.4">◈ SKILL POWER LEVELS</text>
+  
+      <g>
+        <text x="415" y="76" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#f1f5f9">PYTHON &amp; BACKEND</text>
+        <text x="795" y="76" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#00f5d4" text-anchor="end">94%</text>
+        <rect x="415" y="82" width="380" height="10" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <rect x="415" y="82" width="357" height="10" rx="5" fill="#00f5d4" opacity="0.92">
+          <animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" begin="0.00s" repeatCount="indefinite"/>
+        </rect>
+        <text x="415" y="103" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.2" fill="#94a3b8">FastAPI · Django · REST APIs</text>
+      </g>
+      <g>
+        <text x="415" y="121" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#f1f5f9">GENAI &amp; AGENTIC AI</text>
+        <text x="795" y="121" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#a855f7" text-anchor="end">92%</text>
+        <rect x="415" y="127" width="380" height="10" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <rect x="415" y="127" width="350" height="10" rx="5" fill="#a855f7" opacity="0.92">
+          <animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" begin="0.25s" repeatCount="indefinite"/>
+        </rect>
+        <text x="415" y="148" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.2" fill="#94a3b8">LLM · RAG · LangChain · LangGraph</text>
+      </g>
+      <g>
+        <text x="415" y="166" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#f1f5f9">FRONTEND ARCADE</text>
+        <text x="795" y="166" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#38bdf8" text-anchor="end">87%</text>
+        <rect x="415" y="172" width="380" height="10" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <rect x="415" y="172" width="331" height="10" rx="5" fill="#38bdf8" opacity="0.92">
+          <animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" begin="0.50s" repeatCount="indefinite"/>
+        </rect>
+        <text x="415" y="193" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.2" fill="#94a3b8">React.js · HTML5 · CSS3 · JS</text>
+      </g>
+      <g>
+        <text x="415" y="211" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#f1f5f9">DATA &amp; VECTOR DBs</text>
+        <text x="795" y="211" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#fbbf24" text-anchor="end">85%</text>
+        <rect x="415" y="217" width="380" height="10" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <rect x="415" y="217" width="323" height="10" rx="5" fill="#fbbf24" opacity="0.92">
+          <animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" begin="0.75s" repeatCount="indefinite"/>
+        </rect>
+        <text x="415" y="238" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.2" fill="#94a3b8">MySQL · Supabase · ChromaDB</text>
+      </g>
+      <g>
+        <text x="415" y="256" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#f1f5f9">DSA &amp; MENTORSHIP</text>
+        <text x="795" y="256" font-family="ui-monospace, monospace" font-size="11.2" font-weight="700" fill="#fb7185" text-anchor="end">90%</text>
+        <rect x="415" y="262" width="380" height="10" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+        <rect x="415" y="262" width="342" height="10" rx="5" fill="#fb7185" opacity="0.92">
+          <animate attributeName="opacity" values="0.78;1;0.78" dur="2.6s" begin="1.00s" repeatCount="indefinite"/>
+        </rect>
+        <text x="415" y="283" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.2" fill="#94a3b8">NxtWave Instructor · LeetCode</text>
+      </g>
+
+  <!-- Right Card: 5-Axis Radar Chart -->
+  <rect x="834" y="24" width="342" height="278" rx="14" fill="#0b1224" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="858" y="54" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.4">◈ COMBAT RADAR</text>
+  <g>
+    <polygon points="1018.0,152.0 1038.9,167.2 1030.9,191.8 1005.1,191.8 997.1,167.2" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/><polygon points="1018.0,130.0 1059.8,160.4 1043.9,209.6 992.1,209.6 976.2,160.4" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/><polygon points="1018.0,108.0 1080.8,153.6 1056.8,227.4 979.2,227.4 955.2,153.6" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/><polygon points="1018.0,86.0 1101.7,146.8 1069.7,245.2 966.3,245.2 934.3,146.8" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/>
+    <line x1="1018" y1="174" x2="1018.0" y2="86.0" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/><line x1="1018" y1="174" x2="1101.7" y2="146.8" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/><line x1="1018" y1="174" x2="1069.7" y2="245.2" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/><line x1="1018" y1="174" x2="966.3" y2="245.2" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/><line x1="1018" y1="174" x2="934.3" y2="146.8" stroke="#334155" stroke-width="1" stroke-opacity="0.7"/>
+    <polygon points="1018.0,91.3 1095.0,149.0 1063.0,235.9 972.0,237.4 941.8,149.3" fill="url(#radarFill)" stroke="#00f5d4" stroke-width="2.2" stroke-linejoin="round">
+      <animate attributeName="fill-opacity" values="0.72;1;0.72" dur="3.5s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="1018.0" cy="91.3" r="4.2" fill="#00f5d4" stroke="#080c18" stroke-width="1.5"><animate attributeName="r" values="3.8;5.4;3.8" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="1095.0" cy="149.0" r="4.2" fill="#00f5d4" stroke="#080c18" stroke-width="1.5"><animate attributeName="r" values="3.8;5.4;3.8" dur="2.6s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="1063.0" cy="235.9" r="4.2" fill="#00f5d4" stroke="#080c18" stroke-width="1.5"><animate attributeName="r" values="3.8;5.4;3.8" dur="2.6s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="972.0" cy="237.4" r="4.2" fill="#00f5d4" stroke="#080c18" stroke-width="1.5"><animate attributeName="r" values="3.8;5.4;3.8" dur="2.6s" begin="0.9s" repeatCount="indefinite"/></circle><circle cx="941.8" cy="149.3" r="4.2" fill="#00f5d4" stroke="#080c18" stroke-width="1.5"><animate attributeName="r" values="3.8;5.4;3.8" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <text x="1018.0" y="66.0" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle">PYTHON</text><text x="1124.5" y="143.4" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle">GENAI</text><text x="1083.8" y="268.6" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle">FRONTEND</text><text x="952.2" y="268.6" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle">BACKEND</text><text x="911.5" y="143.4" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" text-anchor="middle">MENTOR</text>
+  </g>
+</svg>
